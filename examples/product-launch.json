@@ -1,0 +1,154 @@
+{
+  "title": "Cursor AI - 智能编辑器发布会",
+  "subtitle": "AI-NATIVE DOCUMENT EDITOR",
+  "duration": 122,
+  "output": "cursor-launch.html",
+  "scenes": [
+    {
+      "type": "opening",
+      "title": "Word Cursor",
+      "subtitle": "AI 驱动的智能文档编辑器",
+      "duration": 5,
+      "tags": ["WORD", "EXCEL", "PPT", "AI AGENT"]
+    },
+    {
+      "type": "problem",
+      "title": "每天，你打开多少个窗口？",
+      "subtitle": "Word · Excel · PowerPoint · 浏览器 · 聊天工具",
+      "duration": 5,
+      "stats": [
+        { "from": 0, "to": 5, "suffix": "+", "label": "应用切换", "id": 0 },
+        { "from": 0, "to": 30, "suffix": "%", "label": "时间浪费", "id": 1 },
+        { "from": 0, "to": 999, "suffix": "", "label": "重复操作", "id": 2 }
+      ],
+      "painPoints": [
+        { "icon": "⚠️", "text": "复制 → 粘贴 → 格式丢失 → 重来", "type": "error" }
+      ]
+    },
+    {
+      "type": "problem",
+      "title": "Word 的日常崩溃",
+      "subtitle": "格式错乱 · 版本混乱 · 协作地狱",
+      "duration": 7,
+      "painPoints": [
+        { "icon": "⚠️", "text": "格式粘贴后全部错乱\\n手动修复 2 小时", "type": "error", "style": "bottom:18%;left:10%;width:200px" },
+        { "icon": "🔄", "text": "5 个人 5 个版本\\n谁是最新的？", "type": "warn", "style": "bottom:15%;right:10%;width:200px" },
+        { "icon": "📋", "text": "排版反复调整\\n领导说'再改改'", "style": "top:15%;right:8%;width:180px" }
+      ]
+    },
+    {
+      "type": "problem",
+      "title": "Excel 的公式噩梦",
+      "subtitle": "#REF! · #VALUE! · 循环引用 · 数据丢失",
+      "duration": 7,
+      "stats": [
+        { "from": 0, "to": 47, "suffix": "%", "label": "报表含公式错误", "id": 0 },
+        { "from": 0, "to": 3.2, "suffix": "h", "label": "平均排错时间", "id": 1 }
+      ],
+      "painPoints": [
+        { "icon": "💥", "text": "公式引用断裂\\n一删行全表崩盘", "type": "error", "style": "bottom:12%;left:8%;width:210px" },
+        { "icon": "📊", "text": "数据量一大就卡死\\n10 万行 = 风扇起飞", "type": "warn", "style": "bottom:10%;right:8%;width:210px" }
+      ]
+    },
+    {
+      "type": "problem",
+      "title": "PPT 的审美灾难",
+      "subtitle": "模板老旧 · 排版灾难 · 配色辣眼 · 耗时巨大",
+      "duration": 7,
+      "painPoints": [
+        { "icon": "🎨", "text": "找模板 2 小时 · 改排版 3 小时 · 老板说'太丑了重做'", "style": "bottom:8%;left:50%;transform:translateX(-50%);width:280px" }
+      ]
+    },
+    {
+      "type": "solution",
+      "title": "如果",
+      "subtitle": "一个窗口就够了呢？",
+      "duration": 5,
+      "tags": ["ALL-IN-ONE", "AI-POWERED", "ZERO FRICTION"]
+    },
+    {
+      "type": "solution",
+      "title": "三栏合一 · 所见即所得",
+      "subtitle": "文件树 + 编辑器 + AI 对话 — 一个界面搞定一切",
+      "duration": 11,
+      "tags": ["实时 DIFF", "AI 润色", "一键接受"],
+      "files": [
+        { "name": "📁 工作区", "active": false },
+        { "name": "📄 年度报告.docx", "active": true },
+        { "name": "📄 Q4数据.xlsx" },
+        { "name": "📄 产品介绍.pptx" },
+        { "name": "📄 会议纪要.docx" },
+        { "name": "📁 素材文件夹" }
+      ],
+      "editorContent": [
+        { "type": "heading", "text": "" },
+        { "type": "text", "text": "" },
+        { "type": "text", "text": "" },
+        { "type": "text", "text": "" }
+      ],
+      "chatMessages": [
+        { "type": "user", "text": "帮我润色这段报告，加入具体数据" },
+        { "type": "ai", "text": "好的，我来为您优化这段内容，补充精确数据..." },
+        { "type": "ai", "text": "✓ 已完成 2 处修改，新增数据引用 4 处" }
+      ]
+    },
+    {
+      "type": "solution",
+      "title": "AI 修复公式错误",
+      "subtitle": "一键识别错误 · 自动修复公式 · 实时预览结果",
+      "duration": 11,
+      "tags": ["智能诊断", "自动修复", "批量处理"]
+    },
+    {
+      "type": "solution",
+      "title": "AI 生成 PPT",
+      "subtitle": "输入大纲 → AI 生成 → 一键导出",
+      "duration": 13,
+      "tags": ["AI生成", "专业模板", "即时导出"]
+    },
+    {
+      "type": "data",
+      "title": "更智能的编辑方式",
+      "subtitle": "DIFF 可视化 · AI 润色 · 一键应用",
+      "duration": 7,
+      "stats": [
+        { "from": 0, "to": 100, "suffix": "%", "label": "编辑准确率", "id": 0 },
+        { "from": 10, "to": 0, "suffix": "", "label": "修改轮数", "id": 1 }
+      ]
+    },
+    {
+      "type": "opening",
+      "title": "One More Thing",
+      "subtitle": "/审查 - 智能代码审查",
+      "duration": 8,
+      "tags": ["代码审查", "智能分析", "团队协作"]
+    },
+    {
+      "type": "solution",
+      "title": "PPT 生成流程",
+      "subtitle": "输入大纲 → 结构分析 → 内容生成 → 排版美化 → 导出",
+      "duration": 9,
+      "tags": ["15秒", "2步", "专业级"],
+      "stats": [
+        { "from": 0, "to": 15, "suffix": "秒", "label": "生成时间", "id": 0 },
+        { "from": 10, "to": 2, "suffix": "", "label": "操作步数", "id": 1 },
+        { "from": 0, "to": 100, "suffix": "%", "label": "满意度", "id": 2 }
+      ]
+    },
+    {
+      "type": "solution",
+      "title": "工作流的范式转变",
+      "subtitle": "从工具驱动到意图驱动",
+      "duration": 8,
+      "tags": ["意图驱动", "AI优先", "无缝协作"]
+    },
+    {
+      "type": "finale",
+      "title": "Word Cursor",
+      "subtitle": "一个窗口 · 无限可能",
+      "cta": "立即体验 · 开启智能编辑新时代",
+      "duration": 16,
+      "tags": ["免费试用", "联系销售", "查看文档"]
+    }
+  ]
+}

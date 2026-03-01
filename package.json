@@ -1,0 +1,59 @@
+{
+  "name": "noppt-skill",
+  "version": "1.0.0",
+  "description": "用 HTML 创造电影级演示文稿，替代传统 PPT",
+  "type": "module",
+  "main": "lib/generator.js",
+  "bin": {
+    "noppt": "cli.js"
+  },
+  "scripts": {
+    "test": "node tests/generator.test.js",
+    "create": "node tests/generator.test.js",
+    "preview": "start test-output.html",
+    "dev": "node tests/generator.test.js",
+    "help": "node cli.js help"
+  },
+  "keywords": [
+    "presentation",
+    "html",
+    "animation",
+    "gsap",
+    "slides",
+    "ppt",
+    "claude-code",
+    "skill"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {},
+  "devDependencies": {},
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/noppt.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yourusername/noppt/issues"
+  },
+  "homepage": "https://github.com/yourusername/noppt#readme",
+  "claude": {
+    "skill": true,
+    "name": "noPPT",
+    "description": "创建 HTML 电影级演示文稿",
+    "triggers": [
+      "创建演示",
+      "制作PPT",
+      "生成演示文稿",
+      "产品发布会",
+      "数据报告"
+    ],
+    "commands": [
+      "create-presentation",
+      "add-scene",
+      "preview-presentation"
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "name": "noPPT",
+  "description": "创建电影级的 HTML 演示文稿，替代传统 PPT。支持丰富动画特效、粒子系统、音频同步、时间线控制。",
+  "version": "1.0.0",
+  "author": "Claude Code",
+  "categories": ["presentation", "animation", "web"],
+  "triggers": [
+    "创建演示",
+    "制作PPT",
+    "生成演示文稿",
+    "产品发布会",
+    "数据报告",
+    "演示HTML",
+    "noppt"
+  ],
+  "entry": "index.js",
+  "commands": {
+    "create": "从配置创建演示",
+    "template": "生成配置模板",
+    "preview": "预览演示",
+    "help": "显示帮助"
+  },
+  "dependencies": {
+    "gsap": "^3.12.5"
+  }
+}
