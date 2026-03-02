@@ -1,26 +1,36 @@
 {
   "name": "noPPT",
-  "description": "创建电影级的 HTML 演示文稿，替代传统 PPT。支持丰富动画特效、粒子系统、音频同步、时间线控制。",
+  "description": "创建 HTML 电影级演示文稿，替代传统 PPT。基于 GSAP 动画引擎，支持粒子系统、震荡波、字符揭示等 20+ 特效，通过简单 JSON 配置生成专业的 HTML 幻灯片。",
   "version": "1.0.0",
-  "author": "Claude Code",
-  "categories": ["presentation", "animation", "web"],
+  "author": "Claude Code User",
+  "categories": ["presentation", "animation", "web", "slides"],
   "triggers": [
     "创建演示",
     "制作PPT",
     "生成演示文稿",
     "产品发布会",
     "数据报告",
-    "演示HTML",
-    "noppt"
+    "幻灯片",
+    "noppt",
+    "noPPT"
   ],
-  "entry": "index.js",
+  "entry": "cli.js",
   "commands": {
-    "create": "从配置创建演示",
-    "template": "生成配置模板",
-    "preview": "预览演示",
-    "help": "显示帮助"
+    "create": "交互式创建新的演示文稿",
+    "generate": "从配置文件生成演示",
+    "preview": "在浏览器中预览演示",
+    "help": "显示帮助信息"
   },
-  "dependencies": {
-    "gsap": "^3.12.5"
-  }
+  "dependencies": {},
+  "examples": [
+    "创建产品发布会演示",
+    "生成数据报告演示",
+    "制作品牌故事演示"
+  ],
+  "capabilities": [
+    "根据用户描述自动生成演示配置",
+    "提供场景设计建议和模板",
+    "生成包含完整动画特效的 HTML 文件",
+    "调试和优化演示效果"
+  ]
 }
